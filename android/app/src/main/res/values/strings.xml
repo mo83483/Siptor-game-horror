@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SIPTOR The Last Stream</string>
+    <string name="title_activity_main">SIPTOR The Last Stream</string>
+    <string name="package_name">com.siptor.laststream</string>
+    <string name="custom_url_scheme">com.siptor.laststream</string>
+</resources>
