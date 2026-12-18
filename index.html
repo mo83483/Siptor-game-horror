@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>SIPTOR: THE LAST STREAM</title>
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="loading" class="screen"><div class="logo">SIPTOR</div><div class="bar"><i id="loadbar"></i></div><div id="loadtxt">LOADING...</div></div>
+
+<div id="menu" class="screen hidden">
+  <div class="title glitch" data-t="SIPTOR">SIPTOR</div>
+  <div class="subtitle">THE LAST STREAM</div>
+  <div class="menubtns">
+    <button id="btnPlay" class="mbtn">PLAY</button>
+    <button id="btnSettings" class="mbtn">SETTINGS</button>
+    <button id="btnQuit" class="mbtn">QUIT</button>
+  </div>
+  <div class="ver">v0.1 · vertical slice · Chapter 1</div>
+</div>
+
+<div id="settings" class="screen hidden">
+  <div class="panel">
+    <h2>SETTINGS</h2>
+    <div class="row"><span>GRAPHICS</span>
+      <div class="seg" id="qSeg"><button data-q="low">LOW</button><button data-q="medium">MEDIUM</button><button data-q="high">HIGH</button></div></div>
+    <div class="row"><span>LOOK SENSITIVITY</span><input id="sens" type="range" min="0.4" max="2.2" step="0.1"></div>
+    <div class="row"><span>VOLUME</span><input id="vol" type="range" min="0" max="1" step="0.05"></div>
+    <div class="row"><span>SUBTITLES</span><input id="subs" type="checkbox"></div>
+    <button id="btnBack" class="mbtn small">BACK</button>
+  </div>
+</div>
+
+<div id="hud" class="hidden">
+  <div id="objective" dir="auto"></div>
+  <div id="hearts"></div>
+  <div id="subtitle" dir="auto"></div>
+  <div id="prompt" dir="auto"></div>
+  <div id="hideOverlay"></div>
+  <div id="vignette"></div>
+  <div id="glitchfx"></div>
+</div>
+
+<div id="controls" class="hidden">
+  <div id="zoneL"><div id="joyBase"><div id="joyKnob"></div></div></div>
+  <div id="zoneR"></div>
+  <button id="btnPause" class="cbtn tiny">II</button>
+  <button id="btnFlash" class="cbtn">LIGHT</button>
+  <button id="btnCrouch" class="cbtn">CROUCH</button>
+  <button id="btnRun" class="cbtn">RUN</button>
+  <button id="btnAct" class="cbtn big">USE</button>
+</div>
+
+<div id="pause" class="screen hidden"><div class="panel"><h2>PAUSED</h2>
+  <button id="btnResume" class="mbtn small">RESUME</button><button id="btnToMenu" class="mbtn small">MAIN MENU</button></div></div>
+<div id="gameover" class="screen hidden"><div class="panel red"><h2 id="goTitle">REPLACED</h2><p id="goText" dir="auto"></p>
+  <button id="btnRetry" class="mbtn small">TRY AGAIN</button><button id="btnToMenu2" class="mbtn small">MAIN MENU</button></div></div>
+<div id="end" class="screen hidden"><div class="panel"><h2>END OF CHAPTER 1</h2><p dir="auto">نهاية العرض التجريبي للفصل الأول. الفصل الثاني: THE EMPTY BUILDING قريباً.</p>
+  <button id="btnToMenu3" class="mbtn small">MAIN MENU</button></div></div>
+<div id="fade"></div>
+<div id="closed" class="screen hidden"><p>GAME CLOSED</p></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
